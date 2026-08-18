@@ -1,143 +1,139 @@
 # ☁️ FocusRoom
 
-A cosy and aesthetic productivity web app designed to help students and developers stay focused while studying or working. FocusRoom combines a modern Pomodoro timer, ambient UI, sticky notes, and session tracking into a calm digital workspace that improves concentration and productivity.
+> A cosy digital workspace for studying, coding, and focused work.
 
-Built using pure HTML, CSS, and JavaScript, this project provides a distraction-free environment with smooth animations, elegant visuals, and interactive features.
+FocusRoom is a productivity web application designed to provide a calm, distraction-free environment for study sessions, coding, and deep work.
 
----
+It combines a Pomodoro timer, live clock, draggable sticky notes, ambient UI effects, session tracking, and interactive controls into a single responsive workspace.
 
 ## ✨ Features
 
 ### ⏳ Pomodoro Timer
 
 * Focus, Short Break, and Long Break modes
-* Circular animated progress ring
 * Start, Pause, Resume, and Reset controls
+* Circular progress indicator
 * Session tracking with visual indicators
-* Dynamic browser tab timer updates
+* Dynamic browser-tab timer updates
 
-### 🕒 Live Digital Clock
+### 🕒 Live Clock
 
-* Real-time clock display
-* Updates every second automatically
+* Real-time digital clock
+* Automatically updates every second
 
 ### 📝 Sticky Notes
 
 * Draggable sticky note widget
-* Write reminders, ideas, or tasks
-* Minimize and expand functionality
+* Add reminders, ideas, and tasks
+* Minimize and expand the note
+* Mouse and touch interaction
 
-### 🎨 Aesthetic User Interface
+### 🎵 Ambient Experience
 
-* Minimal and cosy design
-* Ambient background layers and glow effects
-* Smooth transitions and animations
-* Fully responsive layout
+* Ambient sound controls
+* Adjustable volume
+* Spotify playlist integration
+* Animated background effects
+* Smooth UI transitions
 
-### 🔔 Productivity Experience
+### 💬 Productivity Features
 
+* Motivational quote carousel
 * Visual feedback and notifications
-* Clean workspace focused on reducing distractions
-* Designed for studying, coding, and deep work sessions
+* Responsive layout for different screen sizes
+* Clean, minimal interface focused on reducing distractions
 
----
+## 🛠️ Tech Stack
 
-## 🛠️ Technologies Used
-
-* **HTML5** – Structure of the application
-* **CSS3** – Styling, animations, and responsive design
-* **JavaScript (Vanilla JS)** – Functionality and interactivity
-* **Google Fonts** – Typography and aesthetic UI design
-
----
+| Technology   | Purpose                                                               |
+| ------------ | --------------------------------------------------------------------- |
+| HTML5        | Application structure and semantic markup                             |
+| CSS3         | Styling, animations, layouts, and responsive design                   |
+| JavaScript   | Application logic, DOM manipulation, events, timers, and interactions |
+| Google Fonts | Typography                                                            |
 
 ## 📂 Project Structure
 
-```bash
+```text
 FocusRoom/
-│
-├── index.html      # Main webpage structure
-├── style.css       # Styling and animations
-├── script.js       # Application logic and interactivity
+├── index.html      # Main application structure
+├── style.css       # Styling, responsive layouts, and animations
+├── script.js       # Application logic and interactions
+├── screenshots/    # Project screenshots
 └── README.md       # Project documentation
 ```
 
----
+## 🚀 Getting Started
 
-## 🚀 How to Run the Project
-
-1. Download or clone this repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Ras0105/100_days_100_web_project.git
+git clone https://github.com/Ras0105/FocusRoom.git
 ```
 
-2. Open the project folder
+### 2. Navigate to the project
+
 ```bash
-cd 100_days_100_web_project
+cd FocusRoom
 ```
-3. Navigate to the `public/FocusRoom` directory
-```bash
-cd public/FocusRoom
-```
-4. Open index.html in your browser
 
-Enjoy the project!
+### 3. Run the application
 
-Note: If your project folder name is different from `FocusRoom`, replace it with the actual folder name.
+Open `index.html` directly in a browser.
 
----
-## 🙌 Credits
+No build tools or dependencies are required.
 
-This project is part of the original repository created by Dhairya Gothi.
+## 🧠 Key Implementation Concepts
 
-Original Repository:
-https://github.com/dhairyagothi/100_days_100_web_project
-## 📸 Screenshots
+FocusRoom was built using browser-native APIs and JavaScript fundamentals, including:
 
-Add screenshots of your project here.
+* DOM manipulation
+* Event listeners
+* `setInterval()` for timer and clock updates
+* SVG-based progress visualization
+* Local browser storage for persistent note data
+* Mouse and touch events for draggable interactions
+* HTML5 audio
+* Dynamic class and style manipulation
+* CSS Grid and Flexbox
+* CSS custom properties
+* Media queries and responsive layouts
 
-Example:
-
-## 📸 Screenshots
-
-![Home Page](screenshots/homepage1.png)
-![Music Player](screenshots/homepage2.png)
-![Timer Section](screenshots/homepage3.png)
-![Notes Feature & Motivational Quotes](screenshots/homepage4.png)
-![Rresponsive Design](screenshots/image.png)
----
-
-## 🌟 Future Improvements
-
-* Background music and ambient sounds
-* Task management system
-* Dark/Light theme toggle
-* Local storage for notes and sessions
-* Custom timer durations
-* Productivity analytics dashboard
-
----
 ## 🐛 Known Issues
 
-```bash
-- External ambient audio sources may occasionally fail due to CORS restrictions.
-- Spotify embed may require login in some regions.
-```
+* External ambient audio sources may occasionally fail depending on browser or hosting restrictions.
+* Spotify embeds may require user authentication depending on the region or account.
 
-## 👨‍💻 Author
+## 🔮 Future Improvements
+
+* Automatic transitions between focus and break sessions
+* Custom Pomodoro durations
+* Task management
+* Dark/light theme switching
+* Productivity analytics
+* Improved accessibility
+* Modularizing JavaScript into separate feature modules
+
+## 👤 Author
 
 **Rasshi Ashish Srivastav**
 
-* GitHub: urlRas0105 GitHub[https://github.com/Ras0105](https://github.com/Ras0105)
-* LinkedIn: urlRasshi Ashish Srivastav LinkedIn[https://www.linkedin.com/in/rasshi-ashish-srivastav](https://www.linkedin.com/in/rasshi-ashish-srivastav)
+* GitHub: https://github.com/Ras0105
+* LinkedIn: https://www.linkedin.com/in/rasshi-ashish-srivastav
+
+## 📄 Attribution
+
+This project is based on an existing open-source project from the original repository created by Dhairya Gothi.
+
+Original repository:
+https://github.com/dhairyagothi/100_days_100_web_project
+
+The project was used for learning and development purposes, with the current repository maintained by Rasshi Ashish Srivastav.
+
+## 📜 License
+
+This project is intended for learning and personal use.
 
 ---
 
-## 📄 License
-
-This project is open-source and available for learning and personal use.
-
----
-
-> "A cosy corner to do great things." ☁️
+> **A cosy corner to do great things. ☁️**
